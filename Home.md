@@ -1,5 +1,12 @@
-[Server Information](https://github.com/gshslatexintro/latex.gs.hs.kr/wiki/Server-Information)
+# Basic Info
 
-현재(2016.10 기준)
-- root 소유자 : 32기 박승원
-- 계정 소유자 : 32기 양찬솔
+[GSHS TeX Society Homepage's Server Information](https://github.com/gshslatexintro/latex.gs.hs.kr/wiki/Server-Information)
+
+# Admins
+
+## root 계정 소유자
+- 2016.8.11 - 2016.12.26 : 32기 박승원 (@seungwonpark)
+- 2016.12.26 - 현재 : 33기 이준수 (@MariAli-Lover)
+
+## 개인 계정 소유자
+- 32기 양찬솔 (csne@latex.gs.hs.kr, @csne)
