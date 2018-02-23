@@ -6,7 +6,8 @@
 
 ## root 계정 소유자
 - 2016.8.11 - 2016.12.26 : 32기 박승원 (@seungwonpark)
-- 2016.12.26 - 현재 : 33기 이준수 (@MariAli-Lover)
+- 2016.12.26 - 2018.2.7 : 33기 이준수 (@MariAli-Lover)
+- 2018.2.8 - 현재 : 34기 송현진 (@PhysSong)
 
 ## 개인 계정 소유자
-- 32기 양찬솔 (csne@latex.gs.hs.kr, @csne)
+- ~32기 양찬솔 (csne@latex.gs.hs.kr, @csne)~
