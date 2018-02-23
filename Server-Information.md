@@ -5,13 +5,13 @@
 - CentOS release 6.8 (Final)
 
 ## Storage space
-- As of 2016.10.10
+- As of 2018.02.23
 
 | Filesystem | 1K-blocks | Used | Available | Use% | Mounted on |
 |------------|-------|---|---|---|----|
-| /dev/mapper/VolGroup-lv_root       |   51475068    |  8238036 |  40615592 | 17%  |  /  |
-|      tmpfs      |    943552    | 72  |  943480 |  1% |  /dev/shm  |
-|      /dev/sda1      |   487652    | 66400  | 395652  | 15%  |  /boot  |
+| /dev/mapper/VolGroup-lv_root  |  51475068  | 9061356 |  40615592 | 19%  |  /  |
+|      tmpfs      |    943552    | 68  |  943480 |  1% |  /dev/shm  |
+|      /dev/sda1      |   487652    | 95590  | 395652  | 21%  |  /boot  |
 | /dev/mapper/VolGroup-lv_home | 251420436 |  60584 | 238581768 | 1%  | /home |
 
 ## Package manager
