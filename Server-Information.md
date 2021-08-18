@@ -5,7 +5,7 @@
 - Ubuntu 20.04.5 LTS
 
 ## CPU Info
-- Intel(R) Core(TM) i7-4790 CPU @ 3.60GHz x 40
+- Intel(R) Core(TM) i7-4790 CPU @ 3.60GHz
 
 ## Storage space
 - As of 2021.08.17
